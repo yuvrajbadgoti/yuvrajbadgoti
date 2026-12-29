@@ -1,46 +1,21 @@
 
 # 👋 Hi, I'm Yuvraj Badgoti
 
-### Cybersecurity Researcher | Threat Intelligence | AI & Systems Security
+### Cybersecurity Researcher | AI & Systems Security
 
-I'm a cybersecurity researcher interested in understanding how systems fail, how vulnerabilities emerge, and how intelligent security mechanisms can detect and prevent real-world threats.
+- 🛡️ Former Threat Researcher at iZOOlogic
+- 🔬 Interested in AI Security, Threat Intelligence & Vulnerability Research
+- ⚙️ Exploring Reverse Engineering, Malware Analysis & Systems Security
+- 💻 Building cybersecurity tools and research projects
+- 🤝 Open to research and open-source collaborations
 
-- 🔬 Currently exploring **AI Security, Systems Security and Cyber Threat Intelligence**.
-- 🛡️ Previously worked as a **Threat Researcher at iZOOlogic**, focusing on dark web intelligence, threat monitoring and phishing investigations.
-- 🧠 Interested in **vulnerability research, reverse engineering, malware analysis and automated threat detection**.
-- ⚙️ Building security tools, intelligence platforms and AI-assisted cybersecurity systems.
-- 🤝 Open to collaborating on security research, CTFs, open-source projects and research-driven hackathons.
-- 🎯 Long-term goal: Contribute to impactful cybersecurity research and pursue a PhD in AI & Systems Security.
+### Connect
+[LinkedIn](https://linkedin.com/in/yuvrajbadgoti) · [GitHub](https://github.com/yuvrajbadgoti)
 
-### 🔗 Connect with me
+### Tech Stack
+![Skills](https://skillicons.dev/icons?i=python,c,cpp,linux,docker,git,bash,java)
 
-- **LinkedIn:** [Yuvraj Badgoti](https://linkedin.com/in/yuvrajbadgoti)
-- **GitHub:** [@yuvrajbadgoti](https://github.com/yuvrajbadgoti)
-
-### 🧪 Research Interests
-
-`AI Security` · `Systems Security` · `Threat Intelligence` · `Vulnerability Research` · `Reverse Engineering` · `Malware Analysis` · `Program Analysis` · `Detection Engineering`
-
-### 🛠️ Languages & Technologies
-
-**Programming & Scripting**
-
-![Programming](https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript)
-
-**Systems & Infrastructure**
-
-![Systems](https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb)
-
-**Development & AI**
-
-![Development](https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase)
-
-### 📊 GitHub Statistics
-
+### GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti&layout=compact&theme=transparent&hide_border=true)
-
----
-
-*"Understand the system. Challenge its assumptions. Build something more secure."*
+*"Build. Break. Understand. Secure."*
