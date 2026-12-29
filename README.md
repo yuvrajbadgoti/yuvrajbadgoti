@@ -1,25 +1,20 @@
 
 # 👋 Hi, I'm Yuvraj Badgoti
 
-### Cybersecurity Researcher | Threat Intelligence | AI & Systems Security
+**Cybersecurity Researcher | M.Tech @ IIT Roorkee**
 
-- 🛡️ Former Threat Researcher at **iZOOlogic** — Dark Web Intelligence and Threat Research.
-- 🔍 Experience in phishing investigations, threat hunting, OSINT and IOC analysis.
-- 🧠 Interested in AI Security, Systems Security, Vulnerability Research and Reverse Engineering.
-- 🏆 CTF player and team lead with experience in national-level competitions.
-- ⚙️ Building AI-powered security tools and threat intelligence platforms.
-- 🎓 M.Tech student at **IIT Roorkee**.
-- 🎯 Aspiring researcher aiming for an international PhD in AI & Systems Security.
+- 🛡️ Former Threat Researcher at iZOOlogic
+- 🔍 Dark Web Intelligence & Threat Hunting
+- 🧠 AI Security & Systems Security
+- ⚙️ Vulnerability Research & Reverse Engineering
+- 🦠 Malware Analysis & Security Automation
+- 🏆 CTF Player | Team Lead | Open-source Contributor
+- 🚀 Building security tools and AI-driven solutions
 
-### 🔗 Connect
-[LinkedIn](https://linkedin.com/in/yuvrajbadgoti) · [GitHub](https://github.com/yuvrajbadgoti)
+**Tech Stack:** Python · C/C++ · Linux · Docker · Git · Bash
 
-### 🛠️ Tech Stack
-![Skills](https://skillicons.dev/icons?i=python,c,cpp,java,bash,linux,docker,git,django,react,mongodb,mysql)
+**Interests:** Security Research · AI/ML · Systems · PhD Research
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=yuvrajbadgoti&show_icons=true&theme=transparent&hide_border=true)
+[LinkedIn](https://linkedin.com/in/yuvrajbadgoti)
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yuvrajbadgoti&layout=compact&theme=transparent&hide_border=true)
-
-*"Build. Break. Understand. Secure."*
+*"Think like an attacker. Build like a researcher. Defend like an engineer."*
