@@ -11,8 +11,6 @@
 - 🏆 CTF Player | Team Lead | Open-source Contributor
 - 🚀 Building security tools and AI-driven solutions
 
-**Tech Stack:** Python · C/C++ · Linux · Docker · Git · Bash
-
 **Interests:** Security Research · AI/ML · Systems · PhD Research
 
 [LinkedIn](https://linkedin.com/in/yuvrajbadgoti)
