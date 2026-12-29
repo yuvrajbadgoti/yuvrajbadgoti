@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Yuvraj Badgoti
 
 ### Cybersecurity Researcher | Threat Intelligence | AI & Systems Security
@@ -24,22 +25,21 @@ I'm a cybersecurity researcher interested in understanding how systems fail, how
 
 **Programming & Scripting**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript](https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript)" /> \</p>
+![Programming](https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript)
 
 **Systems & Infrastructure**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb](https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb)" /> \</p>
+![Systems](https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb)
 
 **Development & AI**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase](https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase)" /> \</p>
+![Development](https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase)
 
 ### 📊 GitHub Statistics
 
-\<p>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti\&show_icons=true\&theme=transparent\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti\&layout=compact\&theme=transparent\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti&layout=compact&theme=transparent&hide_border=true)
 
 ---
 
