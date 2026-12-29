@@ -1,27 +1,46 @@
-<h1 align="center">Hi 👋, I'm Yuvraj Badgoti</h1>
-<h3 align="center">A curious Hacker</h3>
+# 👋 Hi, I'm Yuvraj Badgoti
 
-- 🔭 I’m currently working at **IzooLogic**
+### Cybersecurity Researcher | Threat Intelligence | AI & Systems Security
 
-- 🌱 I’m currently learning **Cyber threat hunting**
+I'm a cybersecurity researcher interested in understanding how systems fail, how vulnerabilities emerge, and how intelligent security mechanisms can detect and prevent real-world threats.
 
-- 👯 I’m looking to collaborate on **Hackathon projects**
+- 🔬 Currently exploring **AI Security, Systems Security and Cyber Threat Intelligence**.
+- 🛡️ Previously worked as a **Threat Researcher at iZOOlogic**, focusing on dark web intelligence, threat monitoring and phishing investigations.
+- 🧠 Interested in **vulnerability research, reverse engineering, malware analysis and automated threat detection**.
+- ⚙️ Building security tools, intelligence platforms and AI-assisted cybersecurity systems.
+- 🤝 Open to collaborating on security research, CTFs, open-source projects and research-driven hackathons.
+- 🎯 Long-term goal: Contribute to impactful cybersecurity research and pursue a PhD in AI & Systems Security.
 
-- 🤝 I’m looking for help with **cybersecurity consulting**
+### 🔗 Connect with me
 
-- 👨‍💻 All of my projects are available at [click here](https://github.com/yuvrajbadgoti?tab=repositories)
+- **LinkedIn:** [Yuvraj Badgoti](https://linkedin.com/in/yuvrajbadgoti)
+- **GitHub:** [@yuvrajbadgoti](https://github.com/yuvrajbadgoti)
 
-- 💬 Ask me **how to hack systems?**
+### 🧪 Research Interests
 
-- ⚡ Fun fact **I crack lame jokes**
+`AI Security` · `Systems Security` · `Threat Intelligence` · `Vulnerability Research` · `Reverse Engineering` · `Malware Analysis` · `Program Analysis` · `Detection Engineering`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://github.com/yuvrajbadgoti?tab=repositories" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://github.com/yuvrajbadgoti?tab=repositories" height="30" width="40" /></a>
-</p>
+### 🛠️ Languages & Technologies
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+**Programming & Scripting**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti&show_icons=true&locale=en" alt="yuvrajbadgoti" /></p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript](https://skillicons.dev/icons?i=python,c,cpp,java,bash,javascript)" /> \</p>
 
+**Systems & Infrastructure**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb](https://skillicons.dev/icons?i=linux,docker,git,github,mysql,mongodb)" /> \</p>
+
+**Development & AI**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase](https://skillicons.dev/icons?i=django,flask,react,nodejs,firebase)" /> \</p>
+
+### 📊 GitHub Statistics
+
+\<p>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=yuvrajbadgoti\&show_icons=true\&theme=transparent\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajbadgoti\&layout=compact\&theme=transparent\&hide_border=true)" />
+\</p>
+
+---
+
+*"Understand the system. Challenge its assumptions. Build something more secure."*
