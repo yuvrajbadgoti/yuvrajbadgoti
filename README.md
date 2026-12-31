@@ -31,11 +31,11 @@ Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic]
 
 ### what i've built
 
-- **[My Accountability Tracker 2027](https://yuvrajbadgoti.ai.studio/)** — local-first daily habit, Sunday commitment, topic backlog, consistency heatmap, journal, and analytics tracker (IndexedDB + optional sync). [notes](https://yuvrajbadgoti.github.io/projects/accountability-tracker-2027/)
+- **[My Accountability Tracker 2027](https://yuvrajbadgoti.ai.studio/)** — local-first daily habit, Sunday commitment, topic backlog, consistency heatmap, journal, and analytics tracker (`TypeScript · React · Vite · IndexedDB · Firebase`). [code](https://github.com/yuvrajbadgoti/accountability-tracker-2027) · [notes](https://yuvrajbadgoti.github.io/projects/accountability-tracker-2027/)
 - **[KUMBH-SHIELD 2027 — Ardh Mahakumbh SOC](https://yuvrajbadgoti.github.io/projects/kumbh-shield/)** — private government SOC project for phishing, fraud, and misinformation monitoring (`Python · FastAPI · React · OSINT · Local LLMs`, code not public).
 - **[NARCO-INTEL](https://yuvrajbadgoti.github.io/projects/narco-intel/)** — private government local AI intelligence and early-warning platform (`Python · PyTorch · NLP · Embeddings · Local LLMs`, code not public).
-- **[AEGIS-X](https://yuvrajbadgoti.github.io/projects/aegis-x/)** — intelligent security monitoring and autonomous defence research (`Python · Rust · ML · Telemetry`).
-- **[secintel-ai](https://yuvrajbadgoti.github.io/projects/secintel-ai/)** — AI-assisted threat intelligence keeping provenance visible from raw observation to analyst assessment.
+- **[macchanger](https://github.com/yuvrajbadgoti/macchanger)** — minimal Python wrapper around `ifconfig` for changing Linux network interface MAC addresses. [notes](https://yuvrajbadgoti.github.io/projects/macchanger/)
+- **[my-own-text-editor](https://github.com/yuvrajbadgoti/my-own-text-editor)** — lightweight desktop text editor built with Python and Tkinter. [notes](https://yuvrajbadgoti.github.io/projects/my-own-text-editor/)
 
 ### writing & videos
 
