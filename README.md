@@ -23,11 +23,24 @@
 
 Security researcher and M.Tech student at **[IIT Roorkee](https://www.iitr.ac.in/)** (B.Tech CSE-AI, [Anand International College of Engineering](https://anandice.ac.in/), Jaipur).
 
-Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic](https://izoologic.com/)** and worked as a Cyber Security Engineer at **IIT Jammu** on a DRDO-sponsored project:
+Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic](https://izoologic.com/)** — publishing **10 threat advisories and dark web investigations** — and worked as a Cyber Security Engineer at **IIT Jammu** on a DRDO-sponsored project:
 
-- **threat research ([iZOOlogic](https://izoologic.com/))**: tracked ransomware groups, phishing campaigns, APTs, and dark web data leaks; turned raw observations into MITRE ATT&CK-mapped reports and IOCs.
+- **threat research ([iZOOlogic](https://izoologic.com/))**: tracked ransomware groups, underground forums, phishing campaigns, APTs, and AI-agent threats; turned raw observations into published advisories, MITRE ATT&CK-mapped reports, and IOCs.
 - **security engineering (IIT Jammu · DRDO)**: deployed virtual machines with custom kernels, built a C2 server with VB-script bots, and analysed the top ten Microsoft Office CVEs (2019–2023).
 - **community ([YCF Team](https://ycfteam.in/) · [YouTube](https://www.youtube.com/@yuvrajbadgoti))**: founded one of Rajasthan's active CTF teams, organised YCTF (500+ participants), and publish hands-on security walkthroughs.
+
+### published threat research ([iZOOlogic](https://yuvrajbadgoti.github.io/blog/))
+
+- **Apr 2026** · [Alleged BreachForums Exit Scam Triggers Emergence of PwnForums](https://izoologic.com/threat-advisory/alleged-breachforums-exit-scam-triggers-emergence-of-pwnforums/) — forum migration and claimed retention of historical BreachForums user databases
+- **Feb 2026** · [New Underground Forum LeakZone Detected on the Clear Web](https://izoologic.com/web-app-security/new-underground-forum-leakzone-detected-on-the-clear-web/) — search-indexed clear-web cracking and leak forum across eight verticals
+- **Feb 2026** · [ClickFix Is Targeting Mac Users Through Google Ads and Fake AI Guides](https://izoologic.com/ai-machine-learning/clickfix-is-targeting-mac-users-through-google-ads-and-fake-ai-guides/) — malvertising deploying MacSync infostealer via obfuscated Terminal commands
+- **Feb 2026** · [New Dark Web Forum “Kurd Hacker Forum” Emerges Targeting Middle Eastern Data Breaches](https://izoologic.com/cybersecurity/new-dark-web-forum-kurd-hacker-forum-emerges-targeting-middle-eastern-data-breaches/) — rapid growth, alleged breach dumps, and exposed admin-panel OpSec gaps
+- **Feb 2026** · [The AI Agent Black Market: How Molt Road Became the Dark Web of Autonomous Systems](https://izoologic.com/web-app-security/how-molt-road-became-the-dark-web-of-autonomous-systems/) — underground marketplace trading weaponised agent skills, exploits, and poisoned memory files
+- **Nov 2025** · [“CaptainSmok3r” (Threat Actor) — targeting Indian organisations; reported 150+ victims](https://izoologic.com/cybersecurity/captainsmok3r-threat-actor-targeting-indian-organisations-reported-150-victims/) — defacements, webshells, and cPanel access sales
+- **Sep 2025** · [A newly emerged ransomware group – THE GENTLEMEN RANSOMWARE](https://izoologic.com/region/uk/a-newly-emerged-ransomware-group-the-gentlemen-ransomware/) — double extortion across 17 countries terminating 60+ services and 100+ security processes
+- **Nov 2024** · [Malware spread via fake Google Chrome download campaign](https://izoologic.com/threat-advisory/malware-spread-via-fake-google-chrome-download-campaign/) — lookalike Google domains distributing `cho_mea64`
+- **Sep 2024** · [RipperSec, an underground alliance of global hacking profiles](https://izoologic.com/dark-web/rippersec-an-underground-alliance-of-global-hacking-profiles/) — 14-country hacktivist alliance and the MegaMedusa web DDoS tool
+- **Sep 2024** · [Phishing campaign delivers Android banking malware for fraudulent transactions](https://izoologic.com/threat-advisory/phishing-campaign-delivers-android-banking-malware-for-fraudulent-transactions/) — fake reward-points APK harvesting card data and OTP SMS
 
 ### what i've built
 
@@ -39,7 +52,7 @@ Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic]
 
 ### writing & videos
 
-- **[Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/)**: separating direct observations, third-party claims, and analyst judgement ([RSS](https://yuvrajbadgoti.github.io/feed.xml))
+- **[Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/)** ([RSS](https://yuvrajbadgoti.github.io/feed.xml))
 - **YouTube playlists**: [CTF walkthroughs](https://www.youtube.com/playlist?list=PLw69rsTebAWPdLLi7CzLsvTO6Mqbs5Vh5) · [CEH exam review](https://www.youtube.com/playlist?list=PLw69rsTebAWPuiBdCJChfn7QjM9YT-s09)
 
 ### what i'm into
@@ -51,6 +64,6 @@ Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic]
 
 ### older public repos
 
-Early C++ and Python learning projects remain here for reference ([macchanger](https://github.com/yuvrajbadgoti/macchanger) · [my-own-text-editor](https://github.com/yuvrajbadgoti/my-own-text-editor) · [Simple-Linear-Regression](https://github.com/yuvrajbadgoti/Simple-Linear-Regression)).
+Early C++ and Python learning projects remain here for reference ([Simple-Linear-Regression](https://github.com/yuvrajbadgoti/Simple-Linear-Regression) · [SueprMarket-Billing-App](https://github.com/yuvrajbadgoti/SueprMarket-Billing-App) · [Casino-Game-App](https://github.com/yuvrajbadgoti/Casino-Game-App) · [Doctor-s-Appointment-system](https://github.com/yuvrajbadgoti/Doctor-s-Appointment-system) · [Hotel-Management-system](https://github.com/yuvrajbadgoti/Hotel-Management-system) · [Student-Database-Management-System-App](https://github.com/yuvrajbadgoti/Student-Database-Management-System-App)).
 
 Everything else — research notes, project write-ups, and contact details — lives at **[yuvrajbadgoti.github.io](https://yuvrajbadgoti.github.io/)** · [email](mailto:yuvrajbadgoti@gmail.com).
