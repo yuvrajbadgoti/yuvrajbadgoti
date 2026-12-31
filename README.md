@@ -53,7 +53,7 @@ Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic]
 ### writing & videos
 
 - **Medium**: [Finding The Real Origin IPs Hiding Behind CloudFlare or Tor](https://medium.com/@yuvrajbadgoti/finding-the-real-origin-ips-hiding-behind-cloudflare-or-tor-d129a231b47e) (Jan 2026) · [Running MySQL Inside a Container](https://medium.com/@yuvrajbadgoti/running-mysql-inside-a-container-a-guide-to-testing-with-mysql-cli-and-mysql-workbench-57aa96624ec7) (Aug 2023)
-- **Site articles**: [A Structural and Temporal Analysis of the Tor Relay Network](https://yuvrajbadgoti.github.io/blog/tor-relay-network-analysis/) · [ECDSA Nonce Reuse (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/nonce-reuse/) · [Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/) ([RSS](https://yuvrajbadgoti.github.io/feed.xml))
+- **Site articles**: [A Structural and Temporal Analysis of the Tor Relay Network](https://yuvrajbadgoti.github.io/blog/tor-relay-network-analysis/) · [ECDSA Nonce Reuse (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/nonce-reuse/) · [Dual Backup (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/dual-backup/) · [Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/) ([RSS](https://yuvrajbadgoti.github.io/feed.xml))
 - **YouTube playlists**: [CTF walkthroughs](https://www.youtube.com/playlist?list=PLw69rsTebAWPdLLi7CzLsvTO6Mqbs5Vh5) · [CEH exam review](https://www.youtube.com/playlist?list=PLw69rsTebAWPuiBdCJChfn7QjM9YT-s09)
 
 ### what i'm into
