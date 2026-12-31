@@ -21,13 +21,20 @@
   </a>
 </p>
 
-Security researcher and M.Tech student at **[IIT Roorkee](https://www.iitr.ac.in/)** (B.Tech CSE-AI, [Anand International College of Engineering](https://anandice.ac.in/), Jaipur).
+Security researcher and M.Tech student at **[IIT Roorkee](https://www.iitr.ac.in/)** (B.Tech CSE-AI, [Anand International College of Engineering](https://anandice.ac.in/), Jaipur, Rajasthan).
 
-Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic](https://izoologic.com/)** — publishing **10 threat advisories and dark web investigations** — and worked as a Cyber Security Engineer at **IIT Jammu** on a DRDO-sponsored project:
+I work across **threat intelligence**, **reverse engineering & applied cryptography**, and **AI-assisted cyber defence** — from tracking underground forums and ransomware groups to reversing binaries, breaking weak crypto in CTFs, and building local-first security platforms.
 
-- **threat research ([iZOOlogic](https://izoologic.com/))**: tracked ransomware groups, underground forums, phishing campaigns, APTs, and AI-agent threats; turned raw observations into published advisories, MITRE ATT&CK-mapped reports, and IOCs.
+- **threat research ([iZOOlogic](https://izoologic.com/))**: two and a half years tracking ransomware groups, underground forums, phishing campaigns, APTs, and AI-agent threats — **10 published advisories & investigations** with MITRE ATT&CK mapping and IOCs.
 - **security engineering (IIT Jammu · DRDO)**: deployed virtual machines with custom kernels, built a C2 server with VB-script bots, and analysed the top ten Microsoft Office CVEs (2019–2023).
-- **community ([YCF Team](https://ycfteam.in/) · [YouTube](https://www.youtube.com/@yuvrajbadgoti))**: founded one of Rajasthan's active CTF teams, organised YCTF (500+ participants), and publish hands-on security walkthroughs.
+- **ctf & community ([YCF Team](https://ycfteam.in/) · [YouTube](https://www.youtube.com/@yuvrajbadgoti))**: founded one of Rajasthan's active CTF teams, organised YCTF (500+ participants), and publish crypto/RE writeups and security walkthroughs.
+
+### ctf writeups & technical analysis
+
+- **[A Structural and Temporal Analysis of the Tor Relay Network](https://yuvrajbadgoti.github.io/blog/tor-relay-network-analysis/)** — darknet comparisons, Tor-over-VPN tradeoffs, safe isolation, 512-byte cell layout, relay roles, Tor Metrics, and latency vs. MITM threat model
+- **[How on Earth (RE)](https://yuvrajbadgoti.github.io/blog/how-on-earth/)** — reversing a 64-bit Linux ELF in Ghidra, opaque predicate analysis, little-endian ciphertext unpacking, and RC4-like Python decoder
+- **[ECDSA Nonce Reuse (Crypto)](https://yuvrajbadgoti.github.io/blog/nonce-reuse/)** — recovering a `secp256k1` private key from reused `r` values (checking `±k mod n`) with a zero-dependency Python solver
+- **[Dual Backup (Crypto)](https://yuvrajbadgoti.github.io/blog/dual-backup/)** — breaking dual textbook RSA sharing modulus `n` with `gcd(e₁, e₂) = 3` via extended GCD and exact integer cube root
 
 ### published threat research ([iZOOlogic](https://yuvrajbadgoti.github.io/blog/))
 
@@ -53,18 +60,20 @@ Before this I spent two and a half years as a Threat Researcher at **[iZOOlogic]
 ### writing & videos
 
 - **Medium**: [Finding The Real Origin IPs Hiding Behind CloudFlare or Tor](https://medium.com/@yuvrajbadgoti/finding-the-real-origin-ips-hiding-behind-cloudflare-or-tor-d129a231b47e) (Jan 2026) · [Running MySQL Inside a Container](https://medium.com/@yuvrajbadgoti/running-mysql-inside-a-container-a-guide-to-testing-with-mysql-cli-and-mysql-workbench-57aa96624ec7) (Aug 2023)
-- **Site articles**: [A Structural and Temporal Analysis of the Tor Relay Network](https://yuvrajbadgoti.github.io/blog/tor-relay-network-analysis/) · [ECDSA Nonce Reuse (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/nonce-reuse/) · [Dual Backup (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/dual-backup/) · [How on Earth (CTF Writeup)](https://yuvrajbadgoti.github.io/blog/how-on-earth/) · [Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/) ([RSS](https://yuvrajbadgoti.github.io/feed.xml))
+- **Notes & feed**: [Keeping provenance visible in threat intelligence](https://yuvrajbadgoti.github.io/blog/provenance-in-threat-intelligence/) · [All writing & filters](https://yuvrajbadgoti.github.io/blog/) · [RSS](https://yuvrajbadgoti.github.io/feed.xml)
 - **YouTube playlists**: [CTF walkthroughs](https://www.youtube.com/playlist?list=PLw69rsTebAWPdLLi7CzLsvTO6Mqbs5Vh5) · [CEH exam review](https://www.youtube.com/playlist?list=PLw69rsTebAWPuiBdCJChfn7QjM9YT-s09)
 
 ### what i'm into
 
 - **AI security**: adversarial ML, LLM and agent security, model robustness, privacy-preserving workflows
-- **systems security**: OS internals, binary analysis, reverse engineering, memory safety, vulnerability research
-- **intelligent cyber defence**: explainable detection, telemetry correlation, evidence provenance
+- **systems security & RE**: OS internals, ELF/binary analysis, Ghidra reverse engineering, memory safety, vulnerability research
+- **applied crypto & CTFs**: ECDSA/RSA implementation flaws, stream ciphers, hands-on solver tooling
+- **anonymity networks & dark web**: Tor relay architecture, network metrics, origin discovery, threat intelligence provenance
+- **intelligent cyber defence**: explainable detection, telemetry correlation, local LLM-assisted triage
 - **competitions & awards**: 1st at Let's Exploit CTF · 2nd at e-Zenevia 2022 · 12th at Anveshnam 2023 (IIT Jammu & DRDO) · 14th at IIT Bombay 2023 & ApoorvCTF · Best Product & Prototype Display Award at Shodhprayas 2025 · ISEA–ISAP 2026
 
 ### older public repos
 
 Early C++ and Python learning projects remain here for reference ([Simple-Linear-Regression](https://github.com/yuvrajbadgoti/Simple-Linear-Regression) · [SueprMarket-Billing-App](https://github.com/yuvrajbadgoti/SueprMarket-Billing-App) · [Casino-Game-App](https://github.com/yuvrajbadgoti/Casino-Game-App) · [Doctor-s-Appointment-system](https://github.com/yuvrajbadgoti/Doctor-s-Appointment-system) · [Hotel-Management-system](https://github.com/yuvrajbadgoti/Hotel-Management-system) · [Student-Database-Management-System-App](https://github.com/yuvrajbadgoti/Student-Database-Management-System-App)).
 
-Everything else — research notes, project write-ups, and contact details — lives at **[yuvrajbadgoti.github.io](https://yuvrajbadgoti.github.io/)** · [email](mailto:yuvrajbadgoti@gmail.com).
+Everything else — research notes, project write-ups, CTF solvers, and contact details — lives at **[yuvrajbadgoti.github.io](https://yuvrajbadgoti.github.io/)** · [email](mailto:yuvrajbadgoti@gmail.com).
