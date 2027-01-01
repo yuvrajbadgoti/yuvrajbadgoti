@@ -19,6 +19,9 @@
   <a href="https://ycfteam.in/team">
     <img align="center" src="https://img.shields.io/badge/YCF_Team-C0392B?style=for-the-badge&logo=target&logoColor=white" alt="YCF Team" />
   </a>
+  <a href="https://tryhackme.com/p/CROWNPRINCE">
+    <img align="center" src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  </a>
   <a href="https://hackerone.com/crownprince010">
     <img align="center" src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne" />
   </a>
