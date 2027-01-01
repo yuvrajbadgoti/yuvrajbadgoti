@@ -43,6 +43,7 @@ I work across **threat intelligence**, **reverse engineering & applied cryptogra
 
 ### ctf writeups & technical analysis
 
+- **[TryHackMe: Operating Systems Introduction](https://yuvrajbadgoti.github.io/blog/tryhackme-operating-systems-introduction/)** — kernel vs. user space, Linux enumeration (`os-release`, `free -h`, `df -T`, `lsblk -f`), filesystem hierarchy, and flag walkthrough
 - **[A Structural and Temporal Analysis of the Tor Relay Network](https://yuvrajbadgoti.github.io/blog/tor-relay-network-analysis/)** — darknet comparisons, Tor-over-VPN tradeoffs, safe isolation, 512-byte cell layout, relay roles, Tor Metrics, and latency vs. MITM threat model
 - **[How on Earth (RE)](https://yuvrajbadgoti.github.io/blog/how-on-earth/)** — reversing a 64-bit Linux ELF in Ghidra, opaque predicate analysis, little-endian ciphertext unpacking, and RC4-like Python decoder
 - **[ECDSA Nonce Reuse (Crypto)](https://yuvrajbadgoti.github.io/blog/nonce-reuse/)** — recovering a `secp256k1` private key from reused `r` values (checking `±k mod n`) with a zero-dependency Python solver
